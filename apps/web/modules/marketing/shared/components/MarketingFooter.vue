@@ -11,12 +11,12 @@
       <div class="flex flex-col gap-2">
         <div class="font-bold">Partners</div>
         <a
-          href="https://kling40.io/"
-          title="Kling 4.0"
+          href="https://magicvio.com/"
+          title="MAGI-2"
           target="_blank"
           class="block"
         >
-          Kling 4.0
+          MAGI-2
         </a>
         <a
           href="https://tryseedance3.com/"
