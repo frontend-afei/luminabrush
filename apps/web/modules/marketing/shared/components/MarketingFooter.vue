@@ -67,7 +67,7 @@
           AI Image Editor
         </a>
         <a
-          href="https://math-gpt.ai/"
+          href="https://mathai.io/"
           title="Math AI"
           target="_blank"
           class="block"
